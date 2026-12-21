@@ -64,10 +64,10 @@
       "source": {
         "source": "github",
         "repo": "EveryInc/compound-engineering-plugin",
-        "ref": "compound-engineering-v3.39.0",
-        "sha": "bea80fcea450cae35de947d0e35494c80a62d81d"
+        "ref": "compound-engineering-v3.41.0",
+        "sha": "6ac8fc35e542f97f803031191513d17d99ba4999"
       },
-      "description": "[Domain] Every's Compound Engineering plugin — plan, work, review and compound loops for AI-assisted engineering (third-party). Pinned to the commit of release tag compound-engineering-v3.39.0; bumps are reviewed PRs here, per devops-excellence ADR-097."
+      "description": "[Domain] Every's Compound Engineering plugin — plan, work, review and compound loops for AI-assisted engineering (third-party). Pinned to the commit of release tag compound-engineering-v3.41.0; bumps are reviewed PRs here, per devops-excellence ADR-097."
     }
   ]
 }
